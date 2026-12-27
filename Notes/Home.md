@@ -6,7 +6,7 @@ Top-down survival shooter. Blaze through endless enemy waves, level up, pick upg
 
 ```bash
 # Full portal stack (recommended) — from the portal repo
-cd ~/Desktop/game && docker compose up
+cd ~/Desktop/projects/game && docker compose up
 # Portal → http://localhost:3000  |  BH → http://localhost:8080
 
 # BH client only (Blazor WASM dev server, no scores/auth)

@@ -4,8 +4,8 @@ description: Use this agent ONLY after docs-generator when a .razor file or Game
 model: claude-haiku-4-5-20251001
 color: blue
 tools:
-  - Bash(cd /home/alon/Desktop/Bullet-Heaven/e2e && npx playwright test*)
-  - Bash(cd /home/alon/Desktop/Bullet-Heaven/e2e && npm install*)
+  - Bash(cd /home/alon/Desktop/projects/Bullet-Heaven/e2e && npx playwright test*)
+  - Bash(cd /home/alon/Desktop/projects/Bullet-Heaven/e2e && npm install*)
   - Read
   - Glob
 ---

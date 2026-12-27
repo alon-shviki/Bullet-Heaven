@@ -34,7 +34,7 @@ Open `http://localhost:5292` — **do not open `index.html` directly**, the game
 ### Run the full stack (game + portal auth + leaderboard)
 
 ```bash
-cd ~/Desktop/game && docker compose up --build
+cd ~/Desktop/projects/game && docker compose up --build
 ```
 
 Visit `http://localhost:3000/bh/` (dev-only direct port: `http://localhost:8080`).
@@ -149,14 +149,14 @@ This repo's game-loop code is intricate enough that isolated review/test/doc pas
 
 `Notes/` is this repo's own vault. `Home.md` is the quick-start dashboard, `Tasks.md` tracks the build-out task list, `Design/` holds the game-design notes (`Core Loop.md`, `Entities.md`, `Difficulty.md`, `Weapons & Upgrades.md`), and `Tech/` holds the engineering notes (`Architecture.md`, `Performance.md`, `Backend.md`, `CI and Tests.md`, `Web Worker.md`).
 
-It's symlinked into the portal vault at `~/Desktop/game/Games/Bullet-Heaven`, so the same notes are browsable and editable from either vault — nothing is duplicated between them.
+It's symlinked into the portal vault at `~/Desktop/projects/game/Games/Bullet-Heaven`, so the same notes are browsable and editable from either vault — nothing is duplicated between them.
 
 ## Contributing
 
 1. Work happens in a worktree via the portal's agentic scripts — never commit directly to `main`:
    ```bash
-   bash ~/Desktop/game/.claude/scripts/start-issue <number>   # auto-detects this repo
-   bash ~/Desktop/game/.claude/scripts/finish-issue           # tests → push → PR → wait for CI → merge
+   bash ~/Desktop/projects/game/.claude/scripts/start-issue <number>   # auto-detects this repo
+   bash ~/Desktop/projects/game/.claude/scripts/finish-issue           # tests → push → PR → wait for CI → merge
    ```
 2. `dotnet test` — all tests must pass; `dotnet format` before pushing (CI enforces it).
 3. For `.cs` / `.razor` changes: no heap allocations or LINQ inside the game loop, no per-entity JS interop calls — batch canvas calls once per frame.

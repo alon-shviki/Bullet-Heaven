@@ -36,7 +36,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "input=$(cat); [ \"$(printf '%s' \"$input\" | jq -r '.stop_hook_active // false')\" = \"true\" ] && exit 0; [ -f /tmp/bullet-heaven-build-pending ] || exit 0; rm -f /tmp/bullet-heaven-build-pending; out=$(cd /home/alon/Desktop/Bullet-Heaven && dotnet build BulletHeaven.slnx --nologo -v q 2>&1) || { printf 'BUILD GATE FAILED — the solution does not compile. Fix before finishing:\\n%s\\n' \"$out\" >&2; exit 2; }",
+            "command": "input=$(cat); [ \"$(printf '%s' \"$input\" | jq -r '.stop_hook_active // false')\" = \"true\" ] && exit 0; [ -f /tmp/bullet-heaven-build-pending ] || exit 0; rm -f /tmp/bullet-heaven-build-pending; out=$(cd /home/alon/Desktop/projects/Bullet-Heaven && dotnet build BulletHeaven.slnx --nologo -v q 2>&1) || { printf 'BUILD GATE FAILED — the solution does not compile. Fix before finishing:\\n%s\\n' \"$out\" >&2; exit 2; }",
             "timeout": 180,
             "statusMessage": "Build gate: compiling solution..."
           }
