@@ -7,10 +7,10 @@ description: Search, create, and manage notes in the Bullet Heaven Obsidian vaul
 
 ## Vault location
 
-`/home/alon/Desktop/Bullet-Heaven/Notes/`
+`/home/alon/Desktop/projects/Bullet-Heaven/Notes/`
 
 This is a standalone game vault. The portal vault reaches it via a symlink
-(`~/Desktop/game/Games/Bullet-Heaven`) — edit from either side, one source of truth.
+(`~/Desktop/projects/game/Games/Bullet-Heaven`) — edit from either side, one source of truth.
 
 Structure:
 
@@ -37,8 +37,8 @@ Notes/
 
 ### Search
 ```bash
-find "/home/alon/Desktop/Bullet-Heaven/Notes/" -name "*.md" | grep -i "keyword"   # by filename
-grep -rl "keyword" "/home/alon/Desktop/Bullet-Heaven/Notes/" --include="*.md"      # by content
+find "/home/alon/Desktop/projects/Bullet-Heaven/Notes/" -name "*.md" | grep -i "keyword"   # by filename
+grep -rl "keyword" "/home/alon/Desktop/projects/Bullet-Heaven/Notes/" --include="*.md"      # by content
 ```
 Or use the Grep/Glob tools on the vault path.
 
@@ -49,7 +49,7 @@ Or use the Grep/Glob tools on the vault path.
 
 ### Find backlinks
 ```bash
-grep -rl "\[\[Note Title\]\]" "/home/alon/Desktop/Bullet-Heaven/Notes/" --include="*.md"
+grep -rl "\[\[Note Title\]\]" "/home/alon/Desktop/projects/Bullet-Heaven/Notes/" --include="*.md"
 ```
 
 ## Rules

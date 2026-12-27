@@ -1,5 +1,5 @@
 # Standalone client build for local dev. The real stack (portal + auth + games)
-# runs from ~/Desktop/game/docker-compose.yml — auth/scores don't work here.
+# runs from ~/Desktop/projects/game/docker-compose.yml — auth/scores don't work here.
 services:
 
   client:

@@ -31,6 +31,6 @@ The legacy server project (own auth/scores controllers, EF Core + PostgreSQL) wa
 
 ```bash
 # From the portal repo
-cd ~/Desktop/game && docker compose up
+cd ~/Desktop/projects/game && docker compose up
 # Portal → localhost:3000  |  BH → localhost:8080
 ```

@@ -4,7 +4,7 @@ Blazor WASM (.NET 10) survival game. Canvas via `Blazor.Extensions.Canvas`; loop
 
 ## Commands
 - Run game (dev, no auth): `cd BulletHeaven.Client && dotnet watch` → http://localhost:5292 (HTTP context required — never open index.html from disk)
-- Full stack (recommended): `cd ~/Desktop/game && docker compose up` → http://localhost:8080
+- Full stack (recommended): `cd ~/Desktop/projects/game && docker compose up` → http://localhost:3000/bh/
 - Unit tests: `dotnet test BulletHeaven.Tests` · E2E: `cd e2e && npx playwright test` (dev server must be running)
 
 ## Portal integration
@@ -45,21 +45,21 @@ Blazor WASM (.NET 10) survival game. Canvas via `Blazor.Extensions.Canvas`; loop
 
 ## Workflow
 
-Scripts live in the portal repo at `~/Desktop/game/.claude/scripts/` — no machine setup needed. From inside this repo the slug is auto-detected.
+Scripts live in the portal repo at `~/Desktop/projects/game/.claude/scripts/` — no machine setup needed. From inside this repo the slug is auto-detected.
 
 ```bash
 # Issue work (run from BH root or any directory inside BH)
-bash ~/Desktop/game/.claude/scripts/start-issue <number>   # auto-detects bh, no slug needed
+bash ~/Desktop/projects/game/.claude/scripts/start-issue <number>   # auto-detects bh, no slug needed
 # Then from inside the worktree:
-bash ~/Desktop/game/.claude/scripts/finish-issue
+bash ~/Desktop/projects/game/.claude/scripts/finish-issue
 
 # Non-issue work (docs, config)
-bash ~/Desktop/game/.claude/scripts/start-task <name>      # auto-detects bh
+bash ~/Desktop/projects/game/.claude/scripts/start-task <name>      # auto-detects bh
 # Then from inside the worktree:
-bash ~/Desktop/game/.claude/scripts/auto-pr "description"
+bash ~/Desktop/projects/game/.claude/scripts/auto-pr "description"
 ```
 
-Cross-repo triage (all games at once) is at the portal hub (`~/Desktop/game`). Full workflow docs: portal's `Tech/Agentic Pipeline.md` and `Tech/Scripts.md`.
+Cross-repo triage (all games at once) is at the portal hub (`~/Desktop/projects/game`). Full workflow docs: portal's `Tech/Agentic Pipeline.md` and `Tech/Scripts.md`.
 
 New tasks go as GitHub issues, not doc edits:
 ```bash
